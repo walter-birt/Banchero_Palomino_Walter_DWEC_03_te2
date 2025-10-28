@@ -1,0 +1,232 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+/* FORMULARIO LOGIN*/
+form {
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 94%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+/*BIENVENIDA */
+#contenedor-bienvenida,.contenedor-tablero, #informacion-partida{
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+ 
+}
+
+.niveles {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  justify-content: center;
+}
+
+.nivel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#btnPrincipiante, #btnIntermedio, #btnAvanzado {
+    padding: 15px 30px;
+    margin: 10px;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    background: white;
+    color: #3498db;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 500;
+    width: 200px;
+}
+
+#btnPrincipiante:hover, #btnIntermedio:hover, #btnAvanzado:hover {
+    background: #3498db;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.nivel p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+.explicacion {
+  color: #7f8c8d;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 20px 0;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+/* JUEGO.HTML*/
+#info-juego {
+    
+    text-align: center;
+    max-width: 600px;
+    width: 90%;
+    margin: 20px auto;
+}
+#tablero {
+    display: grid;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px auto;
+    
+}
+.carta {
+    width: 70px;
+    height: 90px;
+    background: #1976d2;
+    color: white;
+    font-size: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.3s;
+    box-sizing: border-box; 
+}
+
+.volteada {
+    background: #fff;
+    color: #000;
+    border: 2px solid #1976d2;
+}
+
+.acertada {
+    background: #4caf50;
+    color: #fff;
+    cursor: default;
+    border: 2px solid #000204;
+}
+/*RESULTADO.HTML*/
+#informacion-partida {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+}
+#informacion-partida h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+#informacion-partida h2 {
+    color: #7f8c8d;
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: normal;
+}
+#resultado-contenedor {
+    margin: 25px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+.mensaje-ganador {
+    color: #27ae60;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.mensaje-perdedor {
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.aciertos-totales {
+    color: green;
+    font-size: 18px;
+    margin: 10px 0;
+}
+#volverInicioBtn, #cerrarSesionBtn {
+    width: auto;
+    padding: 12px 25px;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    background: white;
+    color: #3498db;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#volverInicioBtn:hover {
+    background: #3498db;
+    color: white;
+   
+}
+
+#cerrarSesionBtn {
+    border-color: #e74c3c;
+    color: #e74c3c;
+}
+#cerrarSesionBtn:hover {
+    background: #e74c3c;
+    color: white;
+    transform: translateY(-2px);
+}
+#contenedor-botones-resultado{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}

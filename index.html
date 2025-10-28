@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="login">
+    <div>
+        <h1>Par de cartas 🃏</h1>
+        <h2>Inicio de sesión</h2>
+        <form id="formulario-login">
+    
+            <label for="usuario">Usuario</label>
+            <input type="text" id="usuario" name="usuario" required>
+    
+            <label for="contrasenia">Contraseña</label>
+            <input type="password" id="contrasenia" name="contrasenia" required>
+    
+            <button type="submit">Entrar</button>
+
+            <!-- Visualizar mensaje de error-->
+            <div id="mensaje-error" class="error"></div>
+        </form>
+    </div>
+</body>
+<script type="module" src="js/main.js"></script>
+</html>

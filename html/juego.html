@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Juego de Cartas</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body data-pagina="juego">
+    <div>
+        <div id="info-juego">
+            <h1>Par de cartas 🃏</h1>
+            <div id="nivel-actual">Nivel: Principiante</div>
+            <p>Pares encontrados: <b id="aciertosContador">0</b> | Tiempo: <b id="tiempo-restante">0</b>s</p>
+            <p style="font-size:14px;color:#555">Doble clic en una carta para ver una pista.<br>Presiona "R" para reiniciar, "N" elegir nivel.</p>
+        </div>
+        
+        <div class="contenedor-tablero">
+            <div id="tablero"></div>
+        </div>
+    </div>
+    
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>
